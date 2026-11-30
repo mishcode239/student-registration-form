@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7ff">
+  <meta name="description" content="A simple, responsive student registration form project.">
+  <title>Student Registration | Northstar Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <aside class="welcome-panel" aria-label="About Northstar Academy">
+      <a class="brand" href="#top" aria-label="Northstar Academy home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 3.5 24.1 15.9 36.5 20l-12.4 4.1L20 36.5l-4.1-12.4L3.5 20l12.4-4.1L20 3.5Z"/><circle cx="20" cy="20" r="3.2"/></svg></span>
+        <span>northstar<span class="brand-light"> academy</span></span>
+      </a>
+      <div class="welcome-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CHAPTER STARTS HERE</span>
+        <h1>Make room<br>for <span>what’s next.</span></h1>
+        <p>Curious minds grow here. Take the first step and find the course that moves you forward.</p>
+        <div class="student-note">
+          <div class="avatar-stack" aria-hidden="true"><span>AK</span><span>RM</span><span>JS</span><span>+2k</span></div>
+          <div><strong>A community that gets you</strong><small>Join 2,000+ curious learners</small></div>
+        </div>
+      </div>
+      <div class="campus-card" aria-hidden="true">
+        <div class="campus-top"><span class="live-pill"><i></i> OPEN FOR ENROLMENT</span><span class="campus-year">EST. 2014</span></div>
+        <div class="campus-illustration">
+          <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+          <div class="campus-building"><div class="roof"></div><div class="building-body"><div class="building-window"></div><div class="building-window"></div><div class="building-door"></div><div class="building-window"></div><div class="building-window"></div></div></div>
+          <div class="campus-tree tree-left"><i></i><b></b></div><div class="campus-tree tree-right"><i></i><b></b></div>
+          <div class="campus-ground"></div>
+        </div>
+        <div class="campus-bottom"><div><strong>Find your people.</strong><span>Build your future.</span></div><span class="arrow-circle">↗</span></div>
+      </div>
+      <span class="panel-footer">LEARN WITH PURPOSE · GROW WITH CONFIDENCE</span>
+    </aside>
+    <section class="form-panel" id="top" aria-labelledby="form-title">
+      <div class="form-wrap">
+        <div class="mobile-brand brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 3.5 24.1 15.9 36.5 20l-12.4 4.1L20 36.5l-4.1-12.4L3.5 20l12.4-4.1L20 3.5Z"/><circle cx="20" cy="20" r="3.2"/></svg></span><span>northstar<span class="brand-light"> academy</span></span></div>
+        <div class="form-heading">
+          <div class="step-label"><span>01</span><span class="step-line"></span><span class="step-muted">YOUR DETAILS</span></div>
+          <h2 id="form-title">Let’s get to know you.</h2>
+          <p>Fill in your details below to start your registration.</p>
+        </div>
+        <form id="registration-form" novalidate>
+          <div class="form-section-title"><span>PERSONAL INFORMATION</span><i></i></div>
+          <div class="field-grid">
+            <div class="field full-field">
+              <label for="full-name">Full name <span>*</span></label>
+              <div class="input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-3.4 3.2-5.5 7-5.5s6.5 2.1 7 5.5"/></svg><input id="full-name" name="fullName" type="text" placeholder="e.g. Aanya Sharma" autocomplete="name" required minlength="2" maxlength="70"></div>
+              <small class="error-message" id="name-error"></small>
+            </div>
+            <div class="field">
+              <label for="email">Email address <span>*</span></label>
+              <div class="input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7 7.5 5.5L19.5 7"/></svg><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+              <small class="error-message" id="email-error"></small>
+            </div>
+            <div class="field">
+              <label for="phone">Mobile number <span>*</span></label>
+              <div class="input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.8" width="10" height="18.4" rx="2"/><path d="M10 5.8h4M11 18.2h2"/></svg><input id="phone" name="phone" type="tel" placeholder="10-digit number" autocomplete="tel" inputmode="numeric" required></div>
+              <small class="error-message" id="phone-error"></small>
+            </div>
+            <div class="field">
+              <label for="course">Course of interest <span>*</span></label>
+              <div class="input-wrap select-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5M4 17h16M8 7h8M8 10h6"/></svg><select id="course" name="course" required><option value="" disabled selected>Select a course</option><option>Computer Science</option><option>Business Administration</option><option>Design &amp; Creative Arts</option><option>Data Science</option><option>Engineering</option><option>Other</option></select><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></div>
+              <small class="error-message" id="course-error"></small>
+            </div>
+            <fieldset class="field gender-field">
+              <legend>Gender <span>*</span></legend>
+              <div class="radio-group"><label class="radio-option"><input type="radio" name="gender" value="Female" required><span>Female</span></label><label class="radio-option"><input type="radio" name="gender" value="Male"><span>Male</span></label><label class="radio-option"><input type="radio" name="gender" value="Prefer not to say"><span>Prefer not to say</span></label></div>
+              <small class="error-message" id="gender-error"></small>
+            </fieldset>
+          </div>
+          <div class="form-section-title account-title"><span>SECURE YOUR ACCOUNT</span><i></i></div>
+          <div class="field-grid password-grid">
+            <div class="field">
+              <label for="password">Create password <span>*</span></label>
+              <div class="input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/></svg><input id="password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" required minlength="8"><button class="toggle-password" type="button" aria-label="Show password" aria-pressed="false">Show</button></div>
+              <small class="error-message" id="password-error"></small>
+            </div>
+            <div class="field">
+              <label for="confirm-password">Confirm password <span>*</span></label>
+              <div class="input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M9 15l2 2 4-4"/></svg><input id="confirm-password" name="confirmPassword" type="password" placeholder="Enter it one more time" autocomplete="new-password" required><button class="toggle-password" type="button" aria-label="Show password" aria-pressed="false">Show</button></div>
+              <small class="error-message" id="confirm-error"></small>
+            </div>
+          </div>
+          <label class="terms-check"><input id="terms" name="terms" type="checkbox" required><span class="custom-check" aria-hidden="true"></span><span>I agree to the <a href="#terms-note">terms of enrolment</a> and privacy policy.</span></label>
+          <small class="error-message terms-error" id="terms-error"></small>
+          <button class="submit-button" type="submit"><span>Submit registration</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="form-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 19 6v5c0 5-3.2 8.1-7 10-3.8-1.9-7-5-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>Your information is safe with us. We’ll never share your details.</p>
+        </form>
+        <div class="success-card" id="success-card" role="status" aria-live="polite" hidden><span class="success-icon"><svg viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></svg></span><h3>You’re on your way!</h3><p id="success-copy">Your registration has been submitted successfully.</p><button type="button" id="register-another">Register another student</button></div>
+        <footer class="form-footer"><span>© 2025 Northstar Academy</span><a href="#terms-note" id="terms-note">Need help? <strong>Contact us</strong></a></footer>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
